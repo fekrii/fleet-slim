@@ -4,8 +4,7 @@ export
 .PHONY: up down reset ps logs psql migrate seed seed-small bench lint test
 
 up:            ## start the stack and wait for healthchecks
-	docker compose up -d --wait 
-	docker compose run --rm minio-init    # one-shot: creates buckets, then exits
+	docker compose up -d --wait
 
 down:          ## stop containers, keep data
 	docker compose down
