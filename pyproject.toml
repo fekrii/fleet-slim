@@ -1,0 +1,24 @@
+[project]
+name = "battery-fleet-new"
+version = "0.1.0"
+description = "Battery Fleet implementation"
+readme = "README.md"
+authors = [
+    { name = "Fekri", email = "abdulrahman.fekrii@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "psycopg[binary]>=3.3.9",
+    "pydantic-settings>=2.16.4",
+    "typer>=0.29.3",
+]
+
+[tool.ruff]
+line-length = 100
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]

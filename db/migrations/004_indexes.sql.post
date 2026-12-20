@@ -1,0 +1,5 @@
+SET search_path TO fleet;
+CREATE INDEX IF NOT EXISTS telemetry_battery_time_idx ON battery_telemetry (battery_id, measured_at);
+CREATE INDEX IF NOT EXISTS telemetry_received_idx     ON battery_telemetry (received_at);
+CREATE INDEX IF NOT EXISTS readings_meter_time_idx    ON meter_readings (meter_id, reading_at);
+ANALYZE;
